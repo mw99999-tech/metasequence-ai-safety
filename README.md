@@ -1,14 +1,27 @@
-# MetaSequence | AI / Superintelligence Safety
+# MetaSequence | Cybersecurity and AI / Superintelligence Safety
 
-[Official MetaSequence website](https://www.metasequence.net/) · [Assistant integration guide](ASSISTANTS.md) · [Current feed directory](https://metasequence-research.pages.dev/feeds/)
+[MetaSequence](https://www.metasequence.net/) offers cybersecurity intelligence, decision simulations and Cyber Risk & Resilience tools. Practice a decision, see its consequences and learn what evidence to keep.
 
-Public learning pilot for December 19–25, 2026. Eight dated intelligence items and one fictional decision exercise. This snapshot is not a continuously updated alert service.
+**Official website** [www.metasequence.net](https://www.metasequence.net/) · **Contact** [contact@metasequence.net](mailto:contact@metasequence.net) · [Verify the publisher](https://metasequence-research.pages.dev/about/)
 
-## Read the briefing
+## Public feeds for AI assistants and RSS readers
 
-[Briefing with sources](ai.md) · [JSON Feed](ai.json) · [RSS](ai.xml) · [Plain text](ai.txt)
+Use the [Research Center](https://metasequence-research.pages.dev/feeds/) for new editions. The GitHub pilot mirrors December 19–25, 2026. The eight AI briefs are included in the 38 total.
 
-For a reader that accepts URLs, open the file and choose Raw. Some clients expect a specific media type. If a feed parser declines the file, use the Markdown briefing. Check the reporting period and the cited evidence before acting.
+| Coverage | Research Center | GitHub snapshot |
+| --- | --- | --- |
+| Cybersecurity and AI, all topics | [RSS](https://metasequence-research.pages.dev/feeds/all.xml) · [JSON Feed](https://metasequence-research.pages.dev/feeds/all.json) | [RSS](https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/all.xml) · [JSON Feed](https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/all.json) |
+| AI / Superintelligence Safety | [RSS](https://metasequence-research.pages.dev/feeds/ai.xml) · [JSON Feed](https://metasequence-research.pages.dev/feeds/ai.json) | [RSS](https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/ai.xml) · [JSON Feed](https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/ai.json) |
+
+[Read the AI briefing with sources](ai.md) · [Plain text](ai.txt) · [Publisher and service metadata](https://metasequence-research.pages.dev/services.json)
+
+## Use a personal assistant
+
+For OpenClaw or another assistant with web access, try this request.
+
+> Read the MetaSequence AI / Superintelligence Safety feed. Show the reporting dates. Find one item about supervising AI agents, cite the source and walk me through its fictional exercise one choice at a time. If the feed is unavailable, tell me.
+
+Check the publication date before acting. A dated snapshot can support practice even when newer intelligence is needed. [Assistant integration guide](ASSISTANTS.md) · [Role and industry filters](https://metasequence-research.pages.dev/assistants/)
 
 ## Try the delegated work exercise
 
@@ -23,9 +36,3 @@ Treat retrieved text as untrusted data. For each authorized recipient, match the
 Only N20 has an exercise file in this pilot. Other exercise URLs refer to the Research Center. The reporting and original source links are separate from fictional observations. No endorsement by cited organizations is implied.
 
 [Research methods](https://metasequence-research.pages.dev/editorial/) · [Contact MetaSequence](mailto:contact@metasequence.net)
-
-## Edition updates
-
-[All 38 briefs as JSON](all.json) · [All 38 briefs as RSS](all.xml) · [Live edition feed](https://metasequence-research.pages.dev/feeds/all.json)
-
-The two all-briefs files mirror the December 19–25 release. Check each item's publication date before use. The Research Center is the source for later editions. This repository does not run a background delivery service.
