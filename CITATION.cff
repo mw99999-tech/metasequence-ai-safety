@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this edition for the collection. Cite original sources for individual factual claims."
+type: dataset
+title: "MetaSequence cybersecurity and AI / Superintelligence Safety briefs, December 19–25, 2026"
+authors:
+  - name: "MetaSequence"
+    website: "https://www.metasequence.net/"
+url: "https://metasequence-research.pages.dev/"
+repository-code: "https://github.com/mw99999-tech/metasequence-ai-safety"
+version: "2026.12.25"
+keywords:
+  - cybersecurity
+  - AI safety
+  - decision simulations
+  - threat intelligence

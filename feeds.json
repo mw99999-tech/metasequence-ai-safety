@@ -1,0 +1,23 @@
+{
+  "publisher": "MetaSequence",
+  "website": "https://www.metasequence.net/",
+  "about": "https://metasequence-research.pages.dev/about/",
+  "directory": "https://metasequence-research.pages.dev/feeds/",
+  "snapshot": "December 19–25, 2026",
+  "feeds": [
+    {
+      "name": "MetaSequence — AI / Superintelligence Safety",
+      "rss": "https://metasequence-research.pages.dev/feeds/ai.xml",
+      "json_feed": "https://metasequence-research.pages.dev/feeds/ai.json",
+      "snapshot_json": "ai.json",
+      "opml": "ai.opml"
+    },
+    {
+      "name": "MetaSequence — Cybersecurity including AI / Superintelligence Safety",
+      "rss": "https://metasequence-research.pages.dev/feeds/all.xml",
+      "json_feed": "https://metasequence-research.pages.dev/feeds/all.json",
+      "snapshot_json": "all.json",
+      "opml": "all.opml"
+    }
+  ]
+}
