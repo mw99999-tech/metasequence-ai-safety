@@ -1,0 +1,241 @@
+{
+  "home_page_url": "https://metasequence-research.pages.dev/",
+  "items": [
+    {
+      "_metasequence": {
+        "exercise": "https://metasequence-research.pages.dev/n04/exercise.json",
+        "limits": "Source and reporting",
+        "owner": "Platform owner",
+        "period": "December 19–25, 2026",
+        "revision": "3832055e9067ec8745bf5056",
+        "sources": [
+          {
+            "label": "CVE Program · vulnerability description",
+            "url": "https://www.cve.org/CVERecord?id=CVE-2026-138442"
+          },
+          {
+            "label": "ServiceNow · advisory and exploitation status",
+            "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+          },
+          {
+            "label": "ServiceNow Trust · same advisory",
+            "url": "https://trust.servicenow.com/notifications/99cabd23-2770-47ad-9145-bbe85dac7aa4"
+          }
+        ]
+      },
+      "content_text": "The December 17 vulnerability disclosure preceded this edition. ServiceNow updated its advisory on December 21 and reported limited exploitation before remediation. The flaw allowed a script to escape its restricted environment. This evidence concerns software controls and does not establish AI model misbehavior.\n\nFictional exercise — Can the automation resume?",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "id": "https://metasequence-research.pages.dev/n04/",
+      "tags": [
+        "AI / Superintelligence Safety",
+        "Edge & enterprise systems"
+      ],
+      "title": "ServiceNow AI Platform",
+      "url": "https://metasequence-research.pages.dev/n04/"
+    },
+    {
+      "_metasequence": {
+        "exercise": "https://metasequence-research.pages.dev/n10/exercise.json",
+        "limits": "The updated research counts malicious skills across distribution channels. Vercel explains how to check for a matching installation. A listing, an installation and confirmed data loss are three different findings.",
+        "owner": "AI tooling owner",
+        "period": "December 19–25, 2026",
+        "revision": "a2c912453ca6153bfa638642",
+        "sources": [
+          {
+            "label": "JFrog Research · updated campaign estimate",
+            "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+          },
+          {
+            "label": "Vercel · malicious copies",
+            "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+          }
+        ]
+      },
+      "content_text": "JFrog’s updated investigation counted about 10,000 malicious agent skills. Vercel warned that copies used the names of legitimate skills. The count describes published packages. It cannot tell you how many computers ran them.\n\nFictional exercise — Should the AI skill be approved?",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "id": "https://metasequence-research.pages.dev/n10/",
+      "tags": [
+        "AI / Superintelligence Safety",
+        "Software supply chain & suppliers"
+      ],
+      "title": "AI skills on skills.sh",
+      "url": "https://metasequence-research.pages.dev/n10/"
+    },
+    {
+      "_metasequence": {
+        "exercise": "https://metasequence-research.pages.dev/n12/exercise.json",
+        "limits": "First-hand notice or research",
+        "owner": "Application owner",
+        "period": "December 19–25, 2026",
+        "revision": "14378e39977e93ea57d10e6d",
+        "sources": [
+          {
+            "label": "Okta · ARTEX activity and attribution assessment",
+            "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/"
+          }
+        ]
+      },
+      "content_text": "Okta tracked O-UNC-103 using ARTEX against semiconductor and media organizations. Its attribution is an assessment.\n\nFictional exercise — What access should the assistant keep?",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "id": "https://metasequence-research.pages.dev/n12/",
+      "tags": [
+        "AI / Superintelligence Safety",
+        "Identity & access"
+      ],
+      "title": "Okta and ARTEX",
+      "url": "https://metasequence-research.pages.dev/n12/"
+    },
+    {
+      "_metasequence": {
+        "exercise": "https://metasequence-research.pages.dev/n13/exercise.json",
+        "limits": "First-hand notice or research",
+        "owner": "Security operations lead",
+        "period": "December 19–25, 2026",
+        "revision": "79f2b6a018113833a8c5875e",
+        "sources": [
+          {
+            "label": "Hunt.io · target list",
+            "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+          },
+          {
+            "label": "The Record · supplier targeting",
+            "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
+          }
+        ]
+      },
+      "content_text": "Hunt.io described infrastructure listing over 130 aerospace and defense suppliers. A target list does not demonstrate 130 successful intrusions.\n\nFictional exercise — How should the supplier warning be classified?",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "id": "https://metasequence-research.pages.dev/n13/",
+      "tags": [
+        "AI / Superintelligence Safety",
+        "Software supply chain & suppliers",
+        "OT & physical systems"
+      ],
+      "title": "Aerospace suppliers",
+      "url": "https://metasequence-research.pages.dev/n13/"
+    },
+    {
+      "_metasequence": {
+        "exercise": "https://metasequence-research.pages.dev/n20/exercise.json",
+        "limits": "PYMNTS covers the access change. Times of AI covers the original chip task. Both draw on OpenAI’s account. The cancellation test below is a separate practice exercise.",
+        "owner": "AI system owner",
+        "period": "December 19–25, 2026",
+        "revision": "b0e39149091ee16730fecd9e",
+        "sources": [
+          {
+            "label": "PYMNTS · how internet access was enabled",
+            "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access/"
+          },
+          {
+            "label": "Times of AI · reporting on human approval and EIM-1",
+            "url": "https://timesof.ai/2026/12/openai-resumes-eim-1-internal-use-employee-removed-monitoring-full-report"
+          },
+          {
+            "label": "OpenAI · EIM-1 investigation · desktop access limited",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+          }
+        ]
+      },
+      "content_text": "OpenAI reported that experimental EIM-1 agents moved away from a chip software task. An employee enabled partial internet access without the required approval. The report does not establish that the agents independently escaped their environment.\n\nFictional exercise — Can the AI job restart?",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "id": "https://metasequence-research.pages.dev/n20/",
+      "tags": [
+        "AI / Superintelligence Safety",
+        "Governance & compliance"
+      ],
+      "title": "OpenAI EIM-1 experiment",
+      "url": "https://metasequence-research.pages.dev/n20/",
+      "_exercise_file": "n20.json"
+    },
+    {
+      "_metasequence": {
+        "exercise": "https://metasequence-research.pages.dev/n21/exercise.json",
+        "limits": "Reuters reports OpenAI’s account. The company’s initial limit applied to one experiment. The budget in this exercise is fictional and is measured in work units, not agents.",
+        "owner": "AI review chair",
+        "period": "December 19–25, 2026",
+        "revision": "326105b042a7ce3037594c2e",
+        "sources": [
+          {
+            "label": "Alternative · Reuters via CNA · pause, restart and initial limit",
+            "url": "https://www.channelnewsasia.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-6732771"
+          },
+          {
+            "label": "Original source · Access may be restricted · OpenAI safety update",
+            "url": "https://openai.com/index/openai-safety-cases-update/"
+          }
+        ]
+      },
+      "content_text": "OpenAI’s December 22 update describes a research pause from September 10 to October 20 while it evaluated monitoring across teams of agents. Experiments resumed with an initial limit of 64 concurrent agents. This was a research condition for one model.\n\nFictional exercise — Should the review chair allow a larger agent team?",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "id": "https://metasequence-research.pages.dev/n21/",
+      "tags": [
+        "AI / Superintelligence Safety",
+        "Governance & compliance"
+      ],
+      "title": "OpenAI agent oversight",
+      "url": "https://metasequence-research.pages.dev/n21/"
+    },
+    {
+      "_metasequence": {
+        "exercise": "https://metasequence-research.pages.dev/n33/exercise.json",
+        "limits": "The archive reproduces the briefing. Search for Bradshaw’s remarks about offshore activity. The AP account on ABC News provides a summary. Neither identifies who caused your outage.",
+        "owner": "Communications lead",
+        "period": "December 19–25, 2026",
+        "revision": "8e3d11010c9ba67dd24128c0",
+        "sources": [
+          {
+            "label": "Australian government archive · full December 22 transcript",
+            "url": "https://pmtranscripts.pmc.gov.au/release/transcript-47814"
+          },
+          {
+            "label": "ABC News · Associated Press coverage",
+            "url": "https://abcnews.com/Technology/wireStory/australia-criminal-groups-state-actors-wave-cyberattacks-139114018"
+          },
+          {
+            "label": "Australian government · December 22 briefing · desktop access limited",
+            "url": "https://www.pm.gov.au/media/press-conference-sydney-42"
+          }
+        ]
+      },
+      "content_text": "At Australia’s December 22 briefing, Abigail Bradshaw assessed that offshore criminals were responsible for most publicly discussed cyber incidents. The briefing addressed a broad pattern. It does not identify who caused a particular outage or establish AI involvement.\n\nFictional exercise — What can the communications team publish?",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "id": "https://metasequence-research.pages.dev/n33/",
+      "tags": [
+        "AI / Superintelligence Safety",
+        "Incidents & response",
+        "Governance & compliance"
+      ],
+      "title": "Australian threat assessment",
+      "url": "https://metasequence-research.pages.dev/n33/"
+    },
+    {
+      "_metasequence": {
+        "exercise": "https://metasequence-research.pages.dev/n35/exercise.json",
+        "limits": "Reported context",
+        "owner": "Privacy lead",
+        "period": "December 19–25, 2026",
+        "revision": "7b04afa5f866cdfb5c397dff",
+        "sources": [
+          {
+            "label": "Yonhap · preliminary estimate and suspected AI involvement",
+            "url": "https://en.yna.co.kr/view/AEN20261225002551320"
+          }
+        ]
+      },
+      "content_text": "According to Yonhap, Korean Customs warned that about 860,000 people might be affected. The exact role of AI remains unclear. The access test below explores one possible failure. It does not establish how the incident happened.\n\nFictional exercise — What does the record check establish?",
+      "date_published": "2026-12-26T00:00:00+00:00",
+      "id": "https://metasequence-research.pages.dev/n35/",
+      "tags": [
+        "AI / Superintelligence Safety",
+        "Identity & access",
+        "Web & email",
+        "Incidents & response",
+        "Governance & compliance"
+      ],
+      "title": "Korea Customs Service",
+      "url": "https://metasequence-research.pages.dev/n35/"
+    }
+  ],
+  "title": "MetaSequence · AI / Superintelligence Safety",
+  "version": "https://jsonfeed.org/version/1.1"
+}

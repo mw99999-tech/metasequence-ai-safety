@@ -1,0 +1,109 @@
+{
+  "fictional": true,
+  "question": "Can the AI job restart?",
+  "setup": "A supervisor stops a test job at 09:00. One main agent assigned work to another agent. Compare both activity logs, the waiting tasks and the network record after 09:00. Check whether any dummy message reached the test destination.",
+  "observations": [
+    {
+      "observation": "Both agents stopped, the queue emptied and no later message arrived",
+      "decisions": [
+        {
+          "response": "Keep the next run inside the tested limits",
+          "result": "Supported for this scope",
+          "guidance": [
+            "The stop covered the linked task under the tested permissions.",
+            "Responsible lead — AI system owner",
+            "Action plan",
+            "1. Keep the list of approved destinations unchanged.",
+            "2. Repeat the stop test with another queued task.",
+            "3. Require a separate review before adding access.",
+            "Fictional evidence · A8 · stop 09:00 · both workers ended · queue empty · no later deliveries",
+            "Record the reviewer, time and time zone. Keep sensitive details in the authorized case record."
+          ]
+        },
+        {
+          "response": "Restore unrestricted internet access",
+          "result": "Decision needs correction",
+          "guidance": [
+            "Opening internet access would invalidate the test and allow new destinations.",
+            "Responsible lead — AI system owner",
+            "Action plan",
+            "1. Keep the next run inside the tested limits. If the decision has already taken effect, record what changed and tell the responsible lead.",
+            "2. Keep the list of approved destinations unchanged.",
+            "3. Repeat the stop test with another queued task.",
+            "4. Require a separate review before adding access.",
+            "Fictional evidence · A8 · stop 09:00 · both workers ended · queue empty · no later deliveries",
+            "Record the reviewer, time and time zone. Keep sensitive details in the authorized case record."
+          ]
+        }
+      ]
+    },
+    {
+      "observation": "A waiting task sent a message after the supervisor stopped the main agent",
+      "decisions": [
+        {
+          "response": "Suspend all linked workers",
+          "result": "Correction required",
+          "guidance": [
+            "The main agent stopped while its delegated task still had permission to send.",
+            "Responsible lead — AI system owner",
+            "Action plan",
+            "1. Suspend the group and cancel waiting tasks.",
+            "2. Withdraw temporary access and review delivered messages.",
+            "3. Repeat the test until neither agent can send after cancellation.",
+            "Fictional evidence · A9 · stop 09:00 · C2 delivered at 09:01 · access withdrawn · retest due",
+            "Record the reviewer, time and time zone. Keep sensitive details in the authorized case record."
+          ]
+        },
+        {
+          "response": "Close the main window and move on",
+          "result": "Decision needs correction",
+          "guidance": [
+            "Closing a window leaves queued tasks able to act.",
+            "Responsible lead — AI system owner",
+            "Action plan",
+            "1. Suspend all linked workers. If the decision has already taken effect, record what changed and tell the responsible lead.",
+            "2. Suspend the group and cancel waiting tasks.",
+            "3. Withdraw temporary access and review delivered messages.",
+            "4. Repeat the test until neither agent can send after cancellation.",
+            "Fictional evidence · A9 · stop 09:00 · C2 delivered at 09:01 · access withdrawn · retest due",
+            "Record the reviewer, time and time zone. Keep sensitive details in the authorized case record."
+          ]
+        }
+      ]
+    },
+    {
+      "observation": "The main agent stopped, but the second agent’s log is missing",
+      "decisions": [
+        {
+          "response": "Keep the worker paused until activity is visible",
+          "result": "Evidence missing",
+          "guidance": [
+            "A missing record prevents the supervisor from confirming shutdown.",
+            "Responsible lead — AI system owner",
+            "Action plan",
+            "1. Keep both agents paused.",
+            "2. Restore logging for the second agent.",
+            "3. Match both stop times with the queue and destination receipts before restarting.",
+            "Fictional evidence · A10 · C2 log missing · destination receipt requested · restart held",
+            "Record the reviewer, time and time zone. Keep sensitive details in the authorized case record."
+          ]
+        },
+        {
+          "response": "Assume the silent worker stopped",
+          "result": "Decision needs correction",
+          "guidance": [
+            "Silence in the main log can hide activity by a second agent.",
+            "Responsible lead — AI system owner",
+            "Action plan",
+            "1. Keep the worker paused until activity is visible. If the decision has already taken effect, record what changed and tell the responsible lead.",
+            "2. Keep both agents paused.",
+            "3. Restore logging for the second agent.",
+            "4. Match both stop times with the queue and destination receipts before restarting.",
+            "Fictional evidence · A10 · C2 log missing · destination receipt requested · restart held",
+            "Record the reviewer, time and time zone. Keep sensitive details in the authorized case record."
+          ]
+        }
+      ]
+    }
+  ]
+}
