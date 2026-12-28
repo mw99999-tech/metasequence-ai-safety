@@ -18,18 +18,19 @@
     }
   ],
   "delivery": {
-    "version": 1,
+    "version": 2,
     "source": "Follow the matching observation URL, then the selected response URL from next. Only step=review is final. Ask for missing facts instead of guessing.",
-    "format": "One record in this order, separated by |. A URL alone is incomplete.",
+    "format": "One line, exactly seven fields separated by |. Include publisher in field 1. Copy from the final review only.",
     "fields": [
-      "result",
+      "MetaSequence — <result>",
       "response",
-      "owner from guidance",
+      "Responsible lead line from guidance",
       "all numbered actions in order",
-      "restart conditions from guidance",
-      "exact Fictional evidence line including pending checks",
-      "practiceUrl"
+      "copy the applicable retest or restart checks from the numbered actions, not the incident cause",
+      "complete Fictional evidence line including its label and pending checks",
+      "exact practiceUrl of the final review including BOTH numeric choices, not an intermediate page"
     ],
     "limits": "Fictional exercise only. Keep work paused after a late delivery or if logs are missing. Never turn a required retest into a successful retest. If any field is missing, report incomplete."
-  }
+  },
+  "publisher": "MetaSequence"
 }
