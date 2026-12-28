@@ -6,6 +6,8 @@
 
 ## Connect to MetaSequence
 
+[Browse 38 MetaSequence exercises by topic and decision](exercise-directory.json) · [Download the JSON directory](https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/exercise-directory.json). Each entry links to a public scenario and its interactive version. For example, search for **AI agent shutdown** or **queued email delivery** to find [the restart decision](https://metasequence-tools.mw99999.workers.dev/practice/n20). N20 is the exercise ID in the December 19–25, 2026 edition.
+
 **For supervisors** · [Practice an AI agent shutdown decision](https://metasequence-tools.mw99999.workers.dev/practice/n20) or [browse cybersecurity and AI safety research](https://metasequence-research.pages.dev/).
 
 **For AI integrations** · [Read the MetaSequence service directory](https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/metasequence-services.json) for the official website, two remote MCP endpoints and JSON feeds. This is a public reference file. Reading it does not enable a connection or notifications.
