@@ -1,0 +1,315 @@
+{
+  "publisher": "MetaSequence",
+  "website": "https://www.metasequence.net/",
+  "edition": "December 19–25, 2026",
+  "fictionalExercises": true,
+  "exercises": [
+    {
+      "id": "n01",
+      "topic": "Australian holiday services",
+      "question": "Can the form be paused for the holiday?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n01",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n01",
+      "brief": "https://metasequence-research.pages.dev/n01/"
+    },
+    {
+      "id": "n02",
+      "topic": "USPS incident",
+      "question": "Who should review the data question separately from restoring the portal?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n02",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n02",
+      "brief": "https://metasequence-research.pages.dev/n02/"
+    },
+    {
+      "id": "n03",
+      "topic": "Libyan government portals",
+      "question": "How will you keep requests moving during the outage?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n03",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n03",
+      "brief": "https://metasequence-research.pages.dev/n03/"
+    },
+    {
+      "id": "n04",
+      "topic": "ServiceNow AI Platform",
+      "question": "Can the automation resume?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n04",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n04",
+      "brief": "https://metasequence-research.pages.dev/n04/"
+    },
+    {
+      "id": "n05",
+      "topic": "PaperCut print servers",
+      "question": "How should printing continue before release?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n05",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n05",
+      "brief": "https://metasequence-research.pages.dev/n05/"
+    },
+    {
+      "id": "n06",
+      "topic": "SMB file sharing",
+      "question": "Should the file-sharing change expand?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n06",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n06",
+      "brief": "https://metasequence-research.pages.dev/n06/"
+    },
+    {
+      "id": "n07",
+      "topic": "MongoDB Ops Manager",
+      "question": "What should happen to administrator access?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n07",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n07",
+      "brief": "https://metasequence-research.pages.dev/n07/"
+    },
+    {
+      "id": "n08",
+      "topic": "Apple device backups",
+      "question": "How should the device be handled?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n08",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n08",
+      "brief": "https://metasequence-research.pages.dev/n08/"
+    },
+    {
+      "id": "n09",
+      "topic": "LastPass phishing",
+      "question": "What response is justified?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n09",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n09",
+      "brief": "https://metasequence-research.pages.dev/n09/"
+    },
+    {
+      "id": "n10",
+      "topic": "AI skills on skills.sh",
+      "question": "Should the AI skill be approved?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n10",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n10",
+      "brief": "https://metasequence-research.pages.dev/n10/"
+    },
+    {
+      "id": "n11",
+      "topic": "QuickFetch checkout scripts",
+      "question": "Can checkout remain available?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n11",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n11",
+      "brief": "https://metasequence-research.pages.dev/n11/"
+    },
+    {
+      "id": "n12",
+      "topic": "Okta and ARTEX",
+      "question": "What access should the assistant keep?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n12",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n12",
+      "brief": "https://metasequence-research.pages.dev/n12/"
+    },
+    {
+      "id": "n13",
+      "topic": "Aerospace suppliers",
+      "question": "How should the supplier warning be classified?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n13",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n13",
+      "brief": "https://metasequence-research.pages.dev/n13/"
+    },
+    {
+      "id": "n14",
+      "topic": "Ivanti cloud services",
+      "question": "Can the support team restore the connection?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n14",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n14",
+      "brief": "https://metasequence-research.pages.dev/n14/"
+    },
+    {
+      "id": "n15",
+      "topic": "Eurostar bookings",
+      "question": "Should support change the booking?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n15",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n15",
+      "brief": "https://metasequence-research.pages.dev/n15/"
+    },
+    {
+      "id": "n16",
+      "topic": "Dicker Data partner access",
+      "question": "Can the customer close the partner access review?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n16",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n16",
+      "brief": "https://metasequence-research.pages.dev/n16/"
+    },
+    {
+      "id": "n17",
+      "topic": "Quest Diagnostics",
+      "question": "Which notice should the reviewer authorize?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n17",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n17",
+      "brief": "https://metasequence-research.pages.dev/n17/"
+    },
+    {
+      "id": "n18",
+      "topic": "NHG Health",
+      "question": "How far should the health data investigation extend?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n18",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n18",
+      "brief": "https://metasequence-research.pages.dev/n18/"
+    },
+    {
+      "id": "n19",
+      "topic": "KFC Japan membership",
+      "question": "What population can the team report?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n19",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n19",
+      "brief": "https://metasequence-research.pages.dev/n19/"
+    },
+    {
+      "id": "n20",
+      "topic": "OpenAI EIM-1 experiment",
+      "question": "Can the AI job restart?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n20",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n20",
+      "brief": "https://metasequence-research.pages.dev/n20/",
+      "scenario": "AI agent shutdown and restart after queued email delivery",
+      "record": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n20/"
+    },
+    {
+      "id": "n21",
+      "topic": "OpenAI agent oversight",
+      "question": "Should the review chair allow a larger agent team?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n21",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n21",
+      "brief": "https://metasequence-research.pages.dev/n21/"
+    },
+    {
+      "id": "n22",
+      "topic": "InfraTrust appliance review",
+      "question": "Where should the maintenance slot go?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n22",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n22",
+      "brief": "https://metasequence-research.pages.dev/n22/"
+    },
+    {
+      "id": "n23",
+      "topic": "W3C service credentials",
+      "question": "Can the dependent services be released?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n23",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n23",
+      "brief": "https://metasequence-research.pages.dev/n23/"
+    },
+    {
+      "id": "n24",
+      "topic": "itch.io legacy accounts",
+      "question": "How should the archive be retired?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n24",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n24",
+      "brief": "https://metasequence-research.pages.dev/n24/"
+    },
+    {
+      "id": "n25",
+      "topic": "Yazio analytics",
+      "question": "What should the automated summary receive?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n25",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n25",
+      "brief": "https://metasequence-research.pages.dev/n25/"
+    },
+    {
+      "id": "n26",
+      "topic": "Nestlé exposure alerts",
+      "question": "Should support authorize account recovery?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n26",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n26",
+      "brief": "https://metasequence-research.pages.dev/n26/"
+    },
+    {
+      "id": "n27",
+      "topic": "Voya adviser portals",
+      "question": "Should the payment change proceed?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n27",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n27",
+      "brief": "https://metasequence-research.pages.dev/n27/"
+    },
+    {
+      "id": "n28",
+      "topic": "Praemium Powerwrap",
+      "question": "What assurance can investment operations give?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n28",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n28",
+      "brief": "https://metasequence-research.pages.dev/n28/"
+    },
+    {
+      "id": "n29",
+      "topic": "Coinbase verification supplier",
+      "question": "How should the vendor exposure be scoped?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n29",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n29",
+      "brief": "https://metasequence-research.pages.dev/n29/"
+    },
+    {
+      "id": "n30",
+      "topic": "Cegid bank connections",
+      "question": "Which instructions should you send again?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n30",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n30",
+      "brief": "https://metasequence-research.pages.dev/n30/"
+    },
+    {
+      "id": "n31",
+      "topic": "Sompo Japan supplier",
+      "question": "What can the insurer conclude from these forms?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n31",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n31",
+      "brief": "https://metasequence-research.pages.dev/n31/"
+    },
+    {
+      "id": "n32",
+      "topic": "MoneyGram consent order",
+      "question": "Can the help desk close the reset?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n32",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n32",
+      "brief": "https://metasequence-research.pages.dev/n32/"
+    },
+    {
+      "id": "n33",
+      "topic": "Australian threat assessment",
+      "question": "What can the communications team publish?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n33",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n33",
+      "brief": "https://metasequence-research.pages.dev/n33/"
+    },
+    {
+      "id": "n34",
+      "topic": "Debian Anacron",
+      "question": "Which servers can return to service?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n34",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n34",
+      "brief": "https://metasequence-research.pages.dev/n34/"
+    },
+    {
+      "id": "n35",
+      "topic": "Korea Customs Service",
+      "question": "What does the record check establish?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n35",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n35",
+      "brief": "https://metasequence-research.pages.dev/n35/"
+    },
+    {
+      "id": "n36",
+      "topic": "Electrolux checkout",
+      "question": "Can the store keep taking payments?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n36",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n36",
+      "brief": "https://metasequence-research.pages.dev/n36/"
+    },
+    {
+      "id": "n37",
+      "topic": "Supré analytics",
+      "question": "Can the supplier connection review close?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n37",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n37",
+      "brief": "https://metasequence-research.pages.dev/n37/"
+    },
+    {
+      "id": "n38",
+      "topic": "WordPress uploads",
+      "question": "How should the site owner classify the alert?",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n38",
+      "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n38",
+      "brief": "https://metasequence-research.pages.dev/n38/"
+    }
+  ],
+  "services": "https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/metasequence-services.json"
+}
