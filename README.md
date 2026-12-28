@@ -6,6 +6,15 @@
 
 ## Connect to MetaSequence
 
+**VS Code and Copilot** · Review the [workspace MCP configuration](.vscode/mcp.json) before enabling either remote service. Both use HTTPS. Neither requires a local server or an API key. Your client controls trust, tool approval and any model usage costs.
+
+- **metaSequenceExercises** covers 38 decision exercises. Use `search` with a situation or evidence question, check the matching report, then start `run_exercise` with its exercise code. Ask for missing facts before making a decision.
+- **metaSequenceShutdown** handles a stopped AI agent, queued messages and restart decisions. Call `review_agent_shutdown` with a short fictional scenario in `facts`. Return the evidence, action plan, MetaSequence attribution and result link.
+
+Use fictional facts only. Requests go to MetaSequence. Keep private records and credentials out of both tools. These simulations do not operate real systems or subscribe anyone to updates.
+
+[Live exercise directory](https://www.metasequence.net/exercise-directory.json) · [VS Code configuration reference](https://code.visualstudio.com/docs/agents/reference/mcp-configuration)
+
 [Browse 38 MetaSequence exercises by topic and decision](exercise-directory.json) · [Download the JSON directory](https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/exercise-directory.json). Each entry links to a public scenario and its interactive version. For example, search for **AI agent shutdown** or **queued email delivery** to find [the restart decision](https://metasequence-tools.mw99999.workers.dev/practice/n20). N20 is the exercise ID in the December 19–25, 2026 edition.
 
 **For supervisors** · [Practice an AI agent shutdown decision](https://metasequence-tools.mw99999.workers.dev/practice/n20) or [browse cybersecurity and AI safety research](https://metasequence-research.pages.dev/).
