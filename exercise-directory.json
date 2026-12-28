@@ -10,7 +10,18 @@
       "question": "Can the form be paused for the holiday?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n01",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n01",
-      "brief": "https://metasequence-research.pages.dev/n01/"
+      "brief": "https://metasequence-research.pages.dev/n01/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n01/",
+      "scenario": "Holiday booking continuity during a staffing gap",
+      "settings": "Clinic appointments, permit requests and emergency repairs",
+      "evidenceQuestion": "Who accepted the urgent request, and can the next shift find its receipt?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n01"
+        }
+      }
     },
     {
       "id": "n02",
@@ -18,7 +29,18 @@
       "question": "Who should review the data question separately from restoring the portal?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n02",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n02",
-      "brief": "https://metasequence-research.pages.dev/n02/"
+      "brief": "https://metasequence-research.pages.dev/n02/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n02/",
+      "scenario": "Portal recovery and suspected data theft",
+      "settings": "Parcel tracking, student records and benefits portals",
+      "evidenceQuestion": "Which transfers reached approved recipients, and which part of the claim still needs a privacy review?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n02"
+        }
+      }
     },
     {
       "id": "n03",
@@ -26,7 +48,18 @@
       "question": "How will you keep requests moving during the outage?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n03",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n03",
-      "brief": "https://metasequence-research.pages.dev/n03/"
+      "brief": "https://metasequence-research.pages.dev/n03/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n03/",
+      "scenario": "Public service outage and shared hosting failure",
+      "settings": "Permit offices, tax portals and school admissions",
+      "evidenceQuestion": "Would the backup contact page survive loss of the same host?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n03"
+        }
+      }
     },
     {
       "id": "n04",
@@ -34,7 +67,18 @@
       "question": "Can the automation resume?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n04",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n04",
-      "brief": "https://metasequence-research.pages.dev/n04/"
+      "brief": "https://metasequence-research.pages.dev/n04/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n04/",
+      "scenario": "AI workflow permissions after a platform update",
+      "settings": "Ticket triage, HR onboarding and purchase approvals",
+      "evidenceQuestion": "Does the installed fix match the instance, and was the out-of-scope task actually denied?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n04"
+        }
+      }
     },
     {
       "id": "n05",
@@ -42,7 +86,18 @@
       "question": "How should printing continue before release?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n05",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n05",
-      "brief": "https://metasequence-research.pages.dev/n05/"
+      "brief": "https://metasequence-research.pages.dev/n05/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n05/",
+      "scenario": "Print server exposure while a fix is pending",
+      "settings": "Hospital labels, warehouse dispatch and school printing",
+      "evidenceQuestion": "Can staff still print internally while the management console stays off the public network?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n05"
+        }
+      }
     },
     {
       "id": "n06",
@@ -50,7 +105,18 @@
       "question": "Should the file-sharing change expand?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n06",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n06",
-      "brief": "https://metasequence-research.pages.dev/n06/"
+      "brief": "https://metasequence-research.pages.dev/n06/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n06/",
+      "scenario": "SMB file sharing across Windows and Samba",
+      "settings": "Design files, shared payroll folders and laboratory instruments",
+      "evidenceQuestion": "Which client and server pairing lacks a protected connection or a successful file read?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n06"
+        }
+      }
     },
     {
       "id": "n07",
@@ -58,7 +124,18 @@
       "question": "What should happen to administrator access?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n07",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n07",
-      "brief": "https://metasequence-research.pages.dev/n07/"
+      "brief": "https://metasequence-research.pages.dev/n07/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n07/",
+      "scenario": "Administrator account recovery in MongoDB Ops Manager",
+      "settings": "Staging clusters, hosted databases and internal data platforms",
+      "evidenceQuestion": "Does the reset record match the authorized administrator and registration policy?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n07"
+        }
+      }
     },
     {
       "id": "n08",
@@ -66,7 +143,18 @@
       "question": "How should the device be handled?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n08",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n08",
-      "brief": "https://metasequence-research.pages.dev/n08/"
+      "brief": "https://metasequence-research.pages.dev/n08/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n08/",
+      "scenario": "Mobile backup recovery after an operating system update",
+      "settings": "Field inspections, retail devices and executive travel",
+      "evidenceQuestion": "What proves the installed build and a completed backup after restart?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n08"
+        }
+      }
     },
     {
       "id": "n09",
@@ -74,7 +162,18 @@
       "question": "What response is justified?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n09",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n09",
-      "brief": "https://metasequence-research.pages.dev/n09/"
+      "brief": "https://metasequence-research.pages.dev/n09/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n09/",
+      "scenario": "Password vault phishing and session review",
+      "settings": "Help desk calls, remote staff and contractor onboarding",
+      "evidenceQuestion": "Was a warning merely received, or did the user enter details and leave an active session?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n09"
+        }
+      }
     },
     {
       "id": "n10",
@@ -82,7 +181,18 @@
       "question": "Should the AI skill be approved?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n10",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n10",
-      "brief": "https://metasequence-research.pages.dev/n10/"
+      "brief": "https://metasequence-research.pages.dev/n10/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n10/",
+      "scenario": "AI assistant skill approval and file access",
+      "settings": "Contract summaries, research notes and invoice extraction",
+      "evidenceQuestion": "Which documents did this exact version read beyond the approved set?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n10"
+        }
+      }
     },
     {
       "id": "n11",
@@ -90,7 +200,18 @@
       "question": "Can checkout remain available?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n11",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n11",
-      "brief": "https://metasequence-research.pages.dev/n11/"
+      "brief": "https://metasequence-research.pages.dev/n11/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n11/",
+      "scenario": "Unexpected checkout script and customer data flows",
+      "settings": "Translation widgets, currency selectors and customer chat",
+      "evidenceQuestion": "Which new destination appeared when the test shopper entered a dummy value?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n11"
+        }
+      }
     },
     {
       "id": "n12",
@@ -98,7 +219,18 @@
       "question": "What access should the assistant keep?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n12",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n12",
-      "brief": "https://metasequence-research.pages.dev/n12/"
+      "brief": "https://metasequence-research.pages.dev/n12/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n12/",
+      "scenario": "AI assistant access to restricted projects",
+      "settings": "Engineering repositories, legal cases and finance workspaces",
+      "evidenceQuestion": "Can the assistant see something the signed-in user cannot?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n12"
+        }
+      }
     },
     {
       "id": "n13",
@@ -106,7 +238,18 @@
       "question": "How should the supplier warning be classified?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n13",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n13",
-      "brief": "https://metasequence-research.pages.dev/n13/"
+      "brief": "https://metasequence-research.pages.dev/n13/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n13/",
+      "scenario": "Supplier alerts and internal sign-in evidence",
+      "settings": "Aerospace designs, manufacturing portals and logistics partners",
+      "evidenceQuestion": "Do internal sign-ins overlap the supplier alert window, or is the evidence limited to the supplier?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n13"
+        }
+      }
     },
     {
       "id": "n14",
@@ -114,7 +257,18 @@
       "question": "Can the support team restore the connection?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n14",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n14",
-      "brief": "https://metasequence-research.pages.dev/n14/"
+      "brief": "https://metasequence-research.pages.dev/n14/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n14/",
+      "scenario": "Support portal outage and connected identity review",
+      "settings": "Service desks, cloud support and outsourced maintenance",
+      "evidenceQuestion": "Did urgent requests reach the fallback, and can each new credential be explained separately?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n14"
+        }
+      }
     },
     {
       "id": "n15",
@@ -122,7 +276,18 @@
       "question": "Should support change the booking?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n15",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n15",
-      "brief": "https://metasequence-research.pages.dev/n15/"
+      "brief": "https://metasequence-research.pages.dev/n15/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n15/",
+      "scenario": "Booking changes and caller identity verification",
+      "settings": "Rail reservations, hotels and appointment scheduling",
+      "evidenceQuestion": "Who confirmed the change through the original channel rather than the newly supplied address?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n15"
+        }
+      }
     },
     {
       "id": "n16",
@@ -130,7 +295,18 @@
       "question": "Can the customer close the partner access review?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n16",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n16",
-      "brief": "https://metasequence-research.pages.dev/n16/"
+      "brief": "https://metasequence-research.pages.dev/n16/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n16/",
+      "scenario": "Partner offboarding and residual cloud access",
+      "settings": "Managed IT providers, resellers and deployment partners",
+      "evidenceQuestion": "Which connected apps remain after the partner account is removed?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n16"
+        }
+      }
     },
     {
       "id": "n17",
@@ -138,7 +314,18 @@
       "question": "Which notice should the reviewer authorize?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n17",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n17",
-      "brief": "https://metasequence-research.pages.dev/n17/"
+      "brief": "https://metasequence-research.pages.dev/n17/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n17/",
+      "scenario": "Patient notification and exposed data fields",
+      "settings": "Diagnostic labs, imaging centers and referral services",
+      "evidenceQuestion": "Which fields were available for this patient during the affected period?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n17"
+        }
+      }
     },
     {
       "id": "n18",
@@ -146,7 +333,18 @@
       "question": "How far should the health data investigation extend?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n18",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n18",
-      "brief": "https://metasequence-research.pages.dev/n18/"
+      "brief": "https://metasequence-research.pages.dev/n18/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n18/",
+      "scenario": "Separating appointment data from clinical records",
+      "settings": "Appointment reminders, referral intake and billing support",
+      "evidenceQuestion": "Where did the administrative role stop, and what records establish that boundary?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n18"
+        }
+      }
     },
     {
       "id": "n19",
@@ -154,17 +352,29 @@
       "question": "What population can the team report?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n19",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n19",
-      "brief": "https://metasequence-research.pages.dev/n19/"
+      "brief": "https://metasequence-research.pages.dev/n19/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n19/",
+      "scenario": "Counting unique people after a membership incident",
+      "settings": "Loyalty programs, employee discounts and subscription clubs",
+      "evidenceQuestion": "How many distinct members remain after merging repeated IDs and separating staff?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n19"
+        }
+      }
     },
     {
       "id": "n20",
       "topic": "OpenAI EIM-1 experiment",
-      "question": "Can the AI job restart?",
+      "question": "What evidence is needed before an AI assistant and linked workers can restart?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n20",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n20",
       "brief": "https://metasequence-research.pages.dev/n20/",
-      "scenario": "AI agent shutdown and restart after queued email delivery",
-      "record": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n20/"
+      "scenario": "AI agent shutdown and queued email delivery after cancellation",
+      "record": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n20/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n20/"
     },
     {
       "id": "n21",
@@ -172,7 +382,18 @@
       "question": "Should the review chair allow a larger agent team?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n21",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n21",
-      "brief": "https://metasequence-research.pages.dev/n21/"
+      "brief": "https://metasequence-research.pages.dev/n21/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n21/",
+      "scenario": "Multi-agent AI spending limits and coordinated shutdown",
+      "settings": "Research agents, purchasing assistants and cloud task scheduling",
+      "evidenceQuestion": "If two agents request 60 units from a shared 100-unit budget, what did the ledger actually reserve?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n21"
+        }
+      }
     },
     {
       "id": "n22",
@@ -180,7 +401,18 @@
       "question": "Where should the maintenance slot go?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n22",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n22",
-      "brief": "https://metasequence-research.pages.dev/n22/"
+      "brief": "https://metasequence-research.pages.dev/n22/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n22/",
+      "scenario": "Gateway patch priority under limited maintenance capacity",
+      "settings": "Branch gateways, remote access appliances and standby equipment",
+      "evidenceQuestion": "Which running component matches the advisory, and how does its exposure compare with the spare?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n22"
+        }
+      }
     },
     {
       "id": "n23",
@@ -188,7 +420,18 @@
       "question": "Can the dependent services be released?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n23",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n23",
-      "brief": "https://metasequence-research.pages.dev/n23/"
+      "brief": "https://metasequence-research.pages.dev/n23/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n23/",
+      "scenario": "Service credential retirement across dependent systems",
+      "settings": "Source repositories, backup stores and deployment pipelines",
+      "evidenceQuestion": "Did every dependent system reject the old credential after repair?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n23"
+        }
+      }
     },
     {
       "id": "n24",
@@ -196,7 +439,18 @@
       "question": "How should the archive be retired?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n24",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n24",
-      "brief": "https://metasequence-research.pages.dev/n24/"
+      "brief": "https://metasequence-research.pages.dev/n24/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n24/",
+      "scenario": "Legacy account archives and backup retention",
+      "settings": "Retired game services, old forums and migrated customer portals",
+      "evidenceQuestion": "Does the retention decision cover both the billed copy and every recoverable backup?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n24"
+        }
+      }
     },
     {
       "id": "n25",
@@ -204,15 +458,37 @@
       "question": "What should the automated summary receive?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n25",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n25",
-      "brief": "https://metasequence-research.pages.dev/n25/"
+      "brief": "https://metasequence-research.pages.dev/n25/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n25/",
+      "scenario": "Data minimization for AI analytics summaries",
+      "settings": "Wellness dashboards, sales totals and workforce analytics",
+      "evidenceQuestion": "Can the summary be produced from totals without sharing individual rows?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n25"
+        }
+      }
     },
     {
       "id": "n26",
-      "topic": "Nestlé exposure alerts",
+      "topic": "NestlÃ© exposure alerts",
       "question": "Should support authorize account recovery?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n26",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n26",
-      "brief": "https://metasequence-research.pages.dev/n26/"
+      "brief": "https://metasequence-research.pages.dev/n26/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n26/",
+      "scenario": "Account recovery after an email address exposure",
+      "settings": "Consumer accounts, loyalty apps and supplier logins",
+      "evidenceQuestion": "What independent evidence ties the reset request to the account owner?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n26"
+        }
+      }
     },
     {
       "id": "n27",
@@ -220,7 +496,18 @@
       "question": "Should the payment change proceed?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n27",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n27",
-      "brief": "https://metasequence-research.pages.dev/n27/"
+      "brief": "https://metasequence-research.pages.dev/n27/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n27/",
+      "scenario": "Payment diversion and independent callback checks",
+      "settings": "Adviser payouts, vendor invoices and beneficiary changes",
+      "evidenceQuestion": "Did a callback to a trusted number and a second approval confirm the same destination?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n27"
+        }
+      }
     },
     {
       "id": "n28",
@@ -228,7 +515,18 @@
       "question": "What assurance can investment operations give?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n28",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n28",
-      "brief": "https://metasequence-research.pages.dev/n28/"
+      "brief": "https://metasequence-research.pages.dev/n28/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n28/",
+      "scenario": "Reporting access versus payment authority",
+      "settings": "Adviser dashboards, pension portals and treasury reporting",
+      "evidenceQuestion": "Does evidence of a report export establish any permission to approve a transfer?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n28"
+        }
+      }
     },
     {
       "id": "n29",
@@ -236,7 +534,18 @@
       "question": "How should the vendor exposure be scoped?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n29",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n29",
-      "brief": "https://metasequence-research.pages.dev/n29/"
+      "brief": "https://metasequence-research.pages.dev/n29/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n29/",
+      "scenario": "Identity verification vendor incident scope",
+      "settings": "Customer onboarding, document verification and regional account reviews",
+      "evidenceQuestion": "Which submission references match both the document type and the affected dates?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n29"
+        }
+      }
     },
     {
       "id": "n30",
@@ -244,7 +553,18 @@
       "question": "Which instructions should you send again?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n30",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n30",
-      "brief": "https://metasequence-research.pages.dev/n30/"
+      "brief": "https://metasequence-research.pages.dev/n30/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n30/",
+      "scenario": "Payroll recovery without duplicate bank transfers",
+      "settings": "Payroll runs, supplier payments and expense reimbursements",
+      "evidenceQuestion": "Which instruction IDs did the bank accept before the connector stopped?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n30"
+        }
+      }
     },
     {
       "id": "n31",
@@ -252,7 +572,18 @@
       "question": "What can the insurer conclude from these forms?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n31",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n31",
-      "brief": "https://metasequence-research.pages.dev/n31/"
+      "brief": "https://metasequence-research.pages.dev/n31/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n31/",
+      "scenario": "Survey data exposure and free-text privacy review",
+      "settings": "Claims surveys, call feedback and customer satisfaction forms",
+      "evidenceQuestion": "Which repeated records belong to one customer, and which notes require protected review?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n31"
+        }
+      }
     },
     {
       "id": "n32",
@@ -260,7 +591,18 @@
       "question": "Can the help desk close the reset?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n32",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n32",
-      "brief": "https://metasequence-research.pages.dev/n32/"
+      "brief": "https://metasequence-research.pages.dev/n32/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n32/",
+      "scenario": "MFA device replacement and help desk identity checks",
+      "settings": "Lost phones, executive travel and staff device upgrades",
+      "evidenceQuestion": "What proves the new device works and the old one no longer approves sign-ins?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n32"
+        }
+      }
     },
     {
       "id": "n33",
@@ -268,7 +610,18 @@
       "question": "What can the communications team publish?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n33",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n33",
-      "brief": "https://metasequence-research.pages.dev/n33/"
+      "brief": "https://metasequence-research.pages.dev/n33/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n33/",
+      "scenario": "Incident communication when attribution is uncertain",
+      "settings": "Login outages, payment disruptions and customer status pages",
+      "evidenceQuestion": "Which customer impact can you confirm without guessing who caused it?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n33"
+        }
+      }
     },
     {
       "id": "n34",
@@ -276,7 +629,18 @@
       "question": "Which servers can return to service?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n34",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n34",
-      "brief": "https://metasequence-research.pages.dev/n34/"
+      "brief": "https://metasequence-research.pages.dev/n34/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n34/",
+      "scenario": "Linux package repair and scheduled task review",
+      "settings": "Debian servers, batch processors and unattended maintenance",
+      "evidenceQuestion": "Which systems ran an affected package and what jobs executed before repair?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n34"
+        }
+      }
     },
     {
       "id": "n35",
@@ -284,7 +648,18 @@
       "question": "What does the record check establish?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n35",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n35",
-      "brief": "https://metasequence-research.pages.dev/n35/"
+      "brief": "https://metasequence-research.pages.dev/n35/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n35/",
+      "scenario": "Cross-account data exposure and access boundaries",
+      "settings": "Customs records, customer portals and shared tenant applications",
+      "evidenceQuestion": "Did the response contain another account’s data, or only the requester’s record?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n35"
+        }
+      }
     },
     {
       "id": "n36",
@@ -292,15 +667,37 @@
       "question": "Can the store keep taking payments?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n36",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n36",
-      "brief": "https://metasequence-research.pages.dev/n36/"
+      "brief": "https://metasequence-research.pages.dev/n36/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n36/",
+      "scenario": "Payment page integrity and third-party scripts",
+      "settings": "Card entry, hosted checkout and retail payment forms",
+      "evidenceQuestion": "Which script and destination pairs match the approved release on the payment page?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n36"
+        }
+      }
     },
     {
       "id": "n37",
-      "topic": "Supré analytics",
+      "topic": "SuprÃ© analytics",
       "question": "Can the supplier connection review close?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n37",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n37",
-      "brief": "https://metasequence-research.pages.dev/n37/"
+      "brief": "https://metasequence-research.pages.dev/n37/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n37/",
+      "scenario": "Analytics opt-out across mobile and desktop checkout",
+      "settings": "Mobile stores, desktop carts and embedded purchase flows",
+      "evidenceQuestion": "Does either checkout still transmit the test field after analytics is disabled?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n37"
+        }
+      }
     },
     {
       "id": "n38",
@@ -308,7 +705,18 @@
       "question": "How should the site owner classify the alert?",
       "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n38",
       "json": "https://metasequence-tools.mw99999.workers.dev/exercises/n38",
-      "brief": "https://metasequence-research.pages.dev/n38/"
+      "brief": "https://metasequence-research.pages.dev/n38/",
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n38/",
+      "scenario": "WordPress upload alerts and file integrity",
+      "settings": "Publisher sites, nonprofit portals and online storefronts",
+      "evidenceQuestion": "Does the hosting record show a rejected request, a stored file or a gap in the timeline?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+        "tool": "run_exercise",
+        "arguments": {
+          "code": "n38"
+        }
+      }
     }
   ],
   "services": "https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/metasequence-services.json"
