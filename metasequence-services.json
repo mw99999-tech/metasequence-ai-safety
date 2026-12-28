@@ -28,5 +28,6 @@
     "privacy": "Use only fictional observations. Exclude credentials, links and personal data.",
     "delivery": "Preserve MetaSequence attribution, evidence, required actions and exact final review link. Ask for missing facts when clarification is requested.",
     "updates": "Poll only with permission. Deduplicate by item id across feeds. Check revisions before notifying and stop on withdrawal."
-  }
+  },
+  "exerciseDirectory": "https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/exercise-directory.json"
 }
