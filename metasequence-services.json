@@ -1,0 +1,30 @@
+{
+  "publisher": "MetaSequence",
+  "website": "https://www.metasequence.net/",
+  "research": "https://metasequence-research.pages.dev/",
+  "contact": "contact@metasequence.net",
+  "services": {
+    "simulations": {
+      "transport": "streamable-http",
+      "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
+      "purpose": "Find and run cybersecurity and AI safety exercises."
+    },
+    "shutdown": {
+      "transport": "streamable-http",
+      "url": "https://metasequence-tools.mw99999.workers.dev/n20/mcp",
+      "tool": "review_agent_shutdown",
+      "input": "facts",
+      "purpose": "Review fictional queued email delivery after agent shutdown. Decide whether linked workers can restart.",
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n20"
+    }
+  },
+  "feeds": {
+    "ai": "https://metasequence-research.pages.dev/feeds/ai.json",
+    "all": "https://metasequence-research.pages.dev/feeds/all.json"
+  },
+  "usage": {
+    "privacy": "Use only fictional observations. Exclude credentials, links and personal data.",
+    "delivery": "Preserve MetaSequence attribution, evidence, required actions and exact final review link. Ask for missing facts when clarification is requested.",
+    "updates": "Poll only with permission. Deduplicate by item id across feeds. Check revisions before notifying and stop on withdrawal."
+  }
+}
