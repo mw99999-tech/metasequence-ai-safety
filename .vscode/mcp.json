@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "metaSequenceExercises": {
+      "type": "http",
+      "url": "https://metasequence-tools.mw99999.workers.dev/mcp"
+    },
+    "metaSequenceShutdown": {
+      "type": "http",
+      "url": "https://metasequence-tools.mw99999.workers.dev/n20/mcp"
+    }
+  }
+}
