@@ -20,6 +20,8 @@ At the final review, give the supervisor the decision and the work still due. Fo
 
 Use the fields from the selected review only. Read the numbered actions and copy the fictional evidence line from `guidance`. Preserve timestamps, identifiers and outstanding checks. A scheduled retest does not establish a safe restart. Include the final `practiceUrl` so the supervisor can inspect the record. If the review is unavailable, say what is missing.
 
+For automated delivery, the optional [offline formatter](supervisor-record.mjs) accepts a trusted final JSON review from the exercise service. Pass it to `supervisorRecord(review)` to render the seven fields without a model rewrite. It checks the record structure, not source authenticity. If it rejects an incomplete record, retrieve the final review before sending. The formatter does not send messages or grant permission to restart.
+
 ## Public feeds for AI assistants and RSS readers
 
 Use the [Research Center](https://metasequence-research.pages.dev/feeds/) for new editions. The GitHub pilot mirrors December 19–25, 2026. The eight AI briefs are included in the 38 total.
