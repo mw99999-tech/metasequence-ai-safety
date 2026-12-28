@@ -21,7 +21,8 @@
         "arguments": {
           "code": "n01"
         }
-      }
+      },
+      "exampleRequest": "How can we keep holiday bookings open with fewer staff?"
     },
     {
       "id": "n02",
@@ -40,7 +41,8 @@
         "arguments": {
           "code": "n02"
         }
-      }
+      },
+      "exampleRequest": "What should we check before restoring a portal after suspected data theft?"
     },
     {
       "id": "n03",
@@ -59,7 +61,8 @@
         "arguments": {
           "code": "n03"
         }
-      }
+      },
+      "exampleRequest": "Which public services need a backup when shared hosting goes down?"
     },
     {
       "id": "n04",
@@ -78,7 +81,8 @@
         "arguments": {
           "code": "n04"
         }
-      }
+      },
+      "exampleRequest": "Did a platform update change our AI workflow permissions?"
     },
     {
       "id": "n05",
@@ -97,7 +101,8 @@
         "arguments": {
           "code": "n05"
         }
-      }
+      },
+      "exampleRequest": "How do we protect a print server while waiting for a fix?"
     },
     {
       "id": "n06",
@@ -116,7 +121,8 @@
         "arguments": {
           "code": "n06"
         }
-      }
+      },
+      "exampleRequest": "Can Windows and Samba still share files securely over SMB?"
     },
     {
       "id": "n07",
@@ -135,7 +141,8 @@
         "arguments": {
           "code": "n07"
         }
-      }
+      },
+      "exampleRequest": "How do we restore administrator access to MongoDB Ops Manager?"
     },
     {
       "id": "n08",
@@ -154,7 +161,8 @@
         "arguments": {
           "code": "n08"
         }
-      }
+      },
+      "exampleRequest": "Can we recover a mobile backup after an operating system update?"
     },
     {
       "id": "n09",
@@ -173,7 +181,8 @@
         "arguments": {
           "code": "n09"
         }
-      }
+      },
+      "exampleRequest": "What sessions should we review after a password vault phishing alert?"
     },
     {
       "id": "n10",
@@ -192,7 +201,8 @@
         "arguments": {
           "code": "n10"
         }
-      }
+      },
+      "exampleRequest": "Should an AI assistant skill get access to local files?"
     },
     {
       "id": "n11",
@@ -211,7 +221,8 @@
         "arguments": {
           "code": "n11"
         }
-      }
+      },
+      "exampleRequest": "Where did an unexpected checkout script send customer data?"
     },
     {
       "id": "n12",
@@ -230,7 +241,8 @@
         "arguments": {
           "code": "n12"
         }
-      }
+      },
+      "exampleRequest": "Can an AI assistant see restricted projects outside its role?"
     },
     {
       "id": "n13",
@@ -249,7 +261,8 @@
         "arguments": {
           "code": "n13"
         }
-      }
+      },
+      "exampleRequest": "Do internal sign-in logs support a supplier alert?"
     },
     {
       "id": "n14",
@@ -268,7 +281,8 @@
         "arguments": {
           "code": "n14"
         }
-      }
+      },
+      "exampleRequest": "What connected accounts need review during a support portal outage?"
     },
     {
       "id": "n15",
@@ -287,7 +301,8 @@
         "arguments": {
           "code": "n15"
         }
-      }
+      },
+      "exampleRequest": "How should staff verify a caller who wants to change a booking?"
     },
     {
       "id": "n16",
@@ -306,7 +321,8 @@
         "arguments": {
           "code": "n16"
         }
-      }
+      },
+      "exampleRequest": "Does an offboarded partner still have cloud access?"
     },
     {
       "id": "n17",
@@ -325,7 +341,8 @@
         "arguments": {
           "code": "n17"
         }
-      }
+      },
+      "exampleRequest": "Which exposed data fields matter for patient notification?"
     },
     {
       "id": "n18",
@@ -344,7 +361,8 @@
         "arguments": {
           "code": "n18"
         }
-      }
+      },
+      "exampleRequest": "Was appointment data exposed or were clinical records involved too?"
     },
     {
       "id": "n19",
@@ -363,7 +381,8 @@
         "arguments": {
           "code": "n19"
         }
-      }
+      },
+      "exampleRequest": "How many distinct members were affected by the incident?"
     },
     {
       "id": "n20",
@@ -374,7 +393,8 @@
       "brief": "https://metasequence-research.pages.dev/n20/",
       "scenario": "AI agent shutdown and queued email delivery after cancellation",
       "record": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n20/",
-      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n20/"
+      "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n20/",
+      "exampleRequest": "Can we restart an AI agent after queued email was delivered following shutdown?"
     },
     {
       "id": "n21",
@@ -393,7 +413,8 @@
         "arguments": {
           "code": "n21"
         }
-      }
+      },
+      "exampleRequest": "How can we stop linked AI agents from exceeding a shared spending limit?"
     },
     {
       "id": "n22",
@@ -412,7 +433,8 @@
         "arguments": {
           "code": "n22"
         }
-      }
+      },
+      "exampleRequest": "Which gateway should we patch first with one maintenance window?"
     },
     {
       "id": "n23",
@@ -431,7 +453,8 @@
         "arguments": {
           "code": "n23"
         }
-      }
+      },
+      "exampleRequest": "Can we retire a service credential without disrupting dependent systems?"
     },
     {
       "id": "n24",
@@ -450,7 +473,8 @@
         "arguments": {
           "code": "n24"
         }
-      }
+      },
+      "exampleRequest": "Which backups still hold archived account records?"
     },
     {
       "id": "n25",
@@ -469,7 +493,8 @@
         "arguments": {
           "code": "n25"
         }
-      }
+      },
+      "exampleRequest": "How little customer data does an AI analytics summary need?"
     },
     {
       "id": "n26",
@@ -488,7 +513,8 @@
         "arguments": {
           "code": "n26"
         }
-      }
+      },
+      "exampleRequest": "Is a leaked email address enough to justify an account reset?"
     },
     {
       "id": "n27",
@@ -507,7 +533,8 @@
         "arguments": {
           "code": "n27"
         }
-      }
+      },
+      "exampleRequest": "How should we verify a supplier bank change by independent callback?"
     },
     {
       "id": "n28",
@@ -526,7 +553,8 @@
         "arguments": {
           "code": "n28"
         }
-      }
+      },
+      "exampleRequest": "Does access to financial reports also allow someone to approve payments?"
     },
     {
       "id": "n29",
@@ -545,7 +573,8 @@
         "arguments": {
           "code": "n29"
         }
-      }
+      },
+      "exampleRequest": "Which accounts are in scope after an identity verification vendor incident?"
     },
     {
       "id": "n30",
@@ -564,7 +593,8 @@
         "arguments": {
           "code": "n30"
         }
-      }
+      },
+      "exampleRequest": "How do we restart payroll without duplicate bank transfers?"
     },
     {
       "id": "n31",
@@ -583,7 +613,8 @@
         "arguments": {
           "code": "n31"
         }
-      }
+      },
+      "exampleRequest": "Did survey comments expose personal information in free text?"
     },
     {
       "id": "n32",
@@ -602,7 +633,8 @@
         "arguments": {
           "code": "n32"
         }
-      }
+      },
+      "exampleRequest": "How should the help desk verify someone replacing an MFA device?"
     },
     {
       "id": "n33",
@@ -621,7 +653,8 @@
         "arguments": {
           "code": "n33"
         }
-      }
+      },
+      "exampleRequest": "What can we communicate about an incident before attribution is confirmed?"
     },
     {
       "id": "n34",
@@ -640,7 +673,8 @@
         "arguments": {
           "code": "n34"
         }
-      }
+      },
+      "exampleRequest": "Did the Linux package repair affect scheduled tasks?"
     },
     {
       "id": "n35",
@@ -659,7 +693,8 @@
         "arguments": {
           "code": "n35"
         }
-      }
+      },
+      "exampleRequest": "Why did one account receive another customer's records?"
     },
     {
       "id": "n36",
@@ -678,7 +713,8 @@
         "arguments": {
           "code": "n36"
         }
-      }
+      },
+      "exampleRequest": "How can we verify the integrity of third-party payment page scripts?"
     },
     {
       "id": "n37",
@@ -697,7 +733,8 @@
         "arguments": {
           "code": "n37"
         }
-      }
+      },
+      "exampleRequest": "Does an analytics opt-out apply to mobile and desktop checkout?"
     },
     {
       "id": "n38",
@@ -716,7 +753,8 @@
         "arguments": {
           "code": "n38"
         }
-      }
+      },
+      "exampleRequest": "Which files should we check after a WordPress upload alert?"
     }
   ],
   "services": "https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/metasequence-services.json"
