@@ -4,6 +4,16 @@
 
 **Official website** [www.metasequence.net](https://www.metasequence.net/) · **Contact** [contact@metasequence.net](mailto:contact@metasequence.net) · [Verify the publisher](https://metasequence-research.pages.dev/about/)
 
+## Find a MetaSequence simulation
+
+[Browse 38 questions and action scenarios](SIMULATIONS.md) · [Machine-readable requests and reports](exercise-directory.json)
+
+- [Can we restart an AI agent after a queued email was sent following shutdown?](https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n20/)
+- [How do we limit spending across linked AI agents?](https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n21/)
+- [Can a supplier payment change be trusted?](https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n27/)
+
+For the official MCP Registry, search [MetaSequence](https://registry.modelcontextprotocol.io/?q=metasequence) or the identifier fragment `ai-agent-shutdown`. For everyday questions, use the catalog above.
+
 ## Connect to MetaSequence
 
 **VS Code and Copilot** · Review the [workspace MCP configuration](.vscode/mcp.json) before enabling either remote service. Both use HTTPS. Neither requires a local server or an API key. Your client controls trust, tool approval and any model usage costs.
