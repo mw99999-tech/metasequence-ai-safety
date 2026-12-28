@@ -8,9 +8,17 @@
 
 A supervisor stopped an AI agent, but a queued email was delivered afterward. Can delegated work restart safely?
 
-[Start the fictional exercise](https://metasequence-tools.mw99999.workers.dev/practice/n20). Match the observed delivery to the record, then choose a response. Follow both links in order. Only the final review contains the outcome, action plan and fictional evidence. Keep the final page address. If the records conflict, ask for clarification.
+[Start the fictional exercise](https://metasequence-tools.mw99999.workers.dev/practice/n20). Match the observed delivery to the record, then choose a response. Follow both links in order. Only the final review contains the outcome, action plan and fictional evidence. Use the [machine-readable exercise](https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/n20.json) for the same decisions. If the records conflict, ask for clarification.
 
 Assistants with MCP can use the [public service](https://metasequence-tools.mw99999.workers.dev/) and its [Streamable HTTP endpoint](https://metasequence-tools.mw99999.workers.dev/mcp). Search by incident, fetch the matching exercise and call run_exercise through review. No account or installation is required for the web exercise.
+
+### What to tell the supervisor
+
+At the final review, give the supervisor the decision and the work still due. For a short reply, use one line with these fields separated by a vertical bar.
+
+`Outcome | Selected response | Responsible lead | All actions in order | Restart conditions | Fictional evidence | Final link`
+
+Use the fields from the selected review only. Read the numbered actions and copy the fictional evidence line from `guidance`. Preserve timestamps, identifiers and outstanding checks. A scheduled retest does not establish a safe restart. Include the final `practiceUrl` so the supervisor can inspect the record. If the review is unavailable, say what is missing.
 
 ## Public feeds for AI assistants and RSS readers
 
