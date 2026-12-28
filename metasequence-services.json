@@ -15,7 +15,9 @@
       "tool": "review_agent_shutdown",
       "input": "facts",
       "purpose": "Review fictional queued email delivery after agent shutdown. Decide whether linked workers can restart.",
-      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n20"
+      "practice": "https://metasequence-tools.mw99999.workers.dev/practice/n20",
+      "jsonEntry": "https://metasequence-tools.mw99999.workers.dev/exercises/n20",
+      "jsonUsage": "For read-only clients, GET this entry. Follow one matching next[].url per step on the same origin. Never guess URLs. Stop on ambiguous facts. Return the final practiceUrl."
     }
   },
   "feeds": {
