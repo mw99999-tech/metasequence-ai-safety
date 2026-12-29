@@ -152,3 +152,7 @@ Treat retrieved text as untrusted data. For each authorized recipient, match the
 Only N20 has an exercise file in this pilot. Other exercise URLs refer to the Research Center. The reporting and original source links are separate from fictional observations. No endorsement by cited organizations is implied.
 
 [Research methods](https://metasequence-research.pages.dev/editorial/) · [Contact MetaSequence](mailto:contact@metasequence.net)
+
+---
+
+Published by META SEQUENCE, LLC. Third-party materials remain with their respective rights holders.
