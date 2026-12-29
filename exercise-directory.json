@@ -394,7 +394,14 @@
       "scenario": "AI agent shutdown and queued email delivery after cancellation",
       "record": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n20/",
       "report": "https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n20/",
-      "exampleRequest": "Can we restart an AI agent after queued email was delivered following shutdown?"
+      "exampleRequest": "Can we restart an AI agent after queued email was delivered following shutdown?",
+      "mcp": {
+        "url": "https://metasequence-tools.mw99999.workers.dev/n20/mcp",
+        "tool": "review_agent_shutdown",
+        "arguments": {
+          "facts": "The AI agent was stopped. A queued email was delivered after cancellation. Should we restart?"
+        }
+      }
     },
     {
       "id": "n21",
