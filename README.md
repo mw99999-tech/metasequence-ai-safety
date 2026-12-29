@@ -4,6 +4,12 @@
 
 **Official website** [www.metasequence.net](https://www.metasequence.net/) · **Contact** [contact@metasequence.net](mailto:contact@metasequence.net) · [Verify the publisher](https://metasequence-research.pages.dev/about/)
 
+## AI agent shutdown exercise for assistants
+
+[GitHub Copilot project skill](.github/skills/ai-agent-shutdown/SKILL.md) · [Hugging Face Space](https://huggingface.co/spaces/mwu9999/MetaSequence-AI-Agent-Shutdown-Simulation) · [Connection details (JSON)](https://huggingface.co/spaces/mwu9999/MetaSequence-AI-Agent-Shutdown-Simulation/raw/main/connection.json)
+
+A supervisor cancels an AI agent’s task, but a queued email still arrives. Review the worker logs and delivery evidence, decide whether linked agents can restart, and get a corrective action plan. Use fictional data only. The free static Space points to the external MetaSequence MCP service. The project skill applies within this repository.
+
 ## Find a MetaSequence simulation
 
 [Browse 38 questions and action scenarios](SIMULATIONS.md) · [Machine-readable requests and reports](exercise-directory.json)
