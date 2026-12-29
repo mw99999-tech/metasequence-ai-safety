@@ -8,11 +8,18 @@
 
 [Browse 38 questions and action scenarios](SIMULATIONS.md) · [Machine-readable requests and reports](exercise-directory.json)
 
-- [Can we restart an AI agent after a queued email was sent following shutdown?](https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n20/)
 - [How do we limit spending across linked AI agents?](https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n21/)
 - [Can a supplier payment change be trusted?](https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n27/)
 
 For the official MCP Registry, search [MetaSequence](https://registry.modelcontextprotocol.io/?q=metasequence) or the identifier fragment `ai-agent-shutdown`. For everyday questions, use the catalog above.
+
+### Can a supervisor restart an AI agent after a queued email is delivered following cancellation?
+
+[Run the interactive AI safety simulation](https://metasequence-tools.mw99999.workers.dev/practice/n20) · [Review the evidence and sources](https://www.metasequence.net/editions/2026-12-19-to-2026-12-25/reader/n20/)
+
+This ready-to-run tabletop exercise takes two decisions. Match the stop and delivery records to the observed outcome, then decide whether to restart linked workers. The result includes corrective actions, a responsible lead and restart criteria. The queued email is fictional and separate from the reported EIM-1 experiment.
+
+For assistants, use [the N20 exercise data](https://metasequence-tools.mw99999.workers.dev/exercises/n20) or [connect through MCP](#connect-to-metasequence). No custom simulation design is required.
 
 ## How did the simulations perform in testing?
 
