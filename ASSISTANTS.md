@@ -2,6 +2,16 @@
 
 [Official website](https://www.metasequence.net/) · [Research Center](https://metasequence-research.pages.dev/) · [GitHub pilot](https://github.com/mw99999-tech/metasequence-ai-safety)
 
+## Find all 38 simulations from the Hugging Face listing
+
+[Simulation catalog and example requests](simulations.json) · [Hugging Face guide](https://huggingface.co/spaces/mwu9999/MetaSequence-AI-Agent-Shutdown-Simulation)
+
+The static Space highlights the shutdown drill. To reach the full collection from the same service, use the public Hub Spaces search for `agent shutdown`. Read the matching Space's `connection.json` with Hugging Face MCP `hf_fs` and `cat`. Check the publisher and verify the service origin is exactly `https://metasequence-tools.mw99999.workers.dev`. The public [service directory](https://metasequence-tools.mw99999.workers.dev/services.json) at that origin identifies the general endpoint `https://metasequence-tools.mw99999.workers.dev/mcp`. Only use a connection already authorized by the user.
+
+1. Use `find_briefs` to list the edition or `search` with a short fictional question. Never send private records or credentials.
+2. Confirm the scenario fits the question. Use `run_exercise` with its code alone to start. Obtain the missing facts if no observation fits.
+3. Keep the fictional result separate from real operational actions. Return the evidence, guidance and exact practice link. Report when a run is incomplete.
+
 ## Search for an AI agent shutdown drill
 
 Use the exercises server’s `search` tool with `{"query":"shutdown tabletop"}` or `{"query":"queued-email"}`. Review the match before using `run_exercise`. The separate shutdown server accepts fictional evidence through `review_agent_shutdown`.
