@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "metaSequenceExercises": {
+      "url": "https://metasequence-tools.mw99999.workers.dev/mcp"
+    },
+    "metaSequenceShutdown": {
+      "url": "https://metasequence-tools.mw99999.workers.dev/n20/mcp"
+    }
+  }
+}
