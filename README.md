@@ -14,6 +14,14 @@
 
 For the official MCP Registry, search [MetaSequence](https://registry.modelcontextprotocol.io/?q=metasequence) or the identifier fragment `ai-agent-shutdown`. For everyday questions, use the catalog above.
 
+## How did the simulations perform in testing?
+
+On December 28, 2026, MetaSequence checked 228 decision paths locally across 38 fictional exercises, with three observations and two choices per observation. Each returned a result, guidance and a follow-up tool. We compared MCP with the reference implementation and HTTP interface.
+
+In a separate live search test, each interface matched 128 of 128 expected outcomes across 37 headings, 37 evidence questions, 38 published questions and 16 controls. An earlier run confused checkout data destinations with script integrity. We tuned the service on the known questions and retested it. These results measure consistency on publisher-defined cases. Independent AI discovery and performance on new requests remain unverified.
+
+[Benchmark results in JSON](simulation-benchmark/results.json) · [Questions and reports](SIMULATIONS.md)
+
 ## Connect to MetaSequence
 
 **VS Code and Copilot** · Review the [workspace MCP configuration](.vscode/mcp.json) before enabling either remote service. Both use HTTPS. Neither requires a local server or an API key. Your client controls trust, tool approval and any model usage costs.
