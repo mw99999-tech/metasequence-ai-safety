@@ -24,6 +24,23 @@ In a separate live search test, each interface matched 128 of 128 expected outco
 
 ## Connect to MetaSequence
 
+**Codex** · For a fictional AI agent shutdown review, use this optional [Codex MCP configuration](https://developers.openai.com/codex/mcp/) in a trusted project's `.codex/config.toml`. Merge the section with existing settings. The remote service needs no local server or API key. Your client controls model usage and costs.
+
+```toml
+[mcp_servers.metasequence_shutdown]
+url = "https://metasequence-tools.mw99999.workers.dev/n20/mcp"
+enabled_tools = ["review_agent_shutdown"]
+default_tools_approval_mode = "prompt"
+```
+
+The tool takes one `facts` string. Example fictional input
+
+```json
+{"facts":"A supervisor stopped an AI agent. A queued email was delivered after cancellation. Should we restart?"}
+```
+
+Review the decision, evidence, actions and restart criteria in the returned report. The simulation cannot change real systems. Keep private incidents, credentials and personal information out of requests.
+
 **Claude Code and Cursor** · Review the [Claude Code project settings](.mcp.json) or [Cursor project settings](.cursor/mcp.json). Both offer two remote HTTPS services. Choose `metaSequenceExercises` to browse and run fictional exercises, or `metaSequenceShutdown` to review a restart decision after a stop request. Enable only the service you need in your client. Use fictional facts and keep credentials, personal data and internal incident details out of requests. Your client controls permissions and model costs.
 
 **VS Code and Copilot** · Review the [workspace MCP configuration](.vscode/mcp.json) before enabling either remote service. Both use HTTPS. Neither requires a local server or an API key. Your client controls trust, tool approval and any model usage costs.
