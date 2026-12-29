@@ -8,6 +8,8 @@
 
 **Should a supervisor restart an AI agent if a queued email was delivered after cancellation?** [Run the interactive N20 exercise](https://metasequence-tools.mw99999.workers.dev/practice/n20) with fictional evidence. Compare the stop time with the delivery log, check what a delegated worker did, and decide whether the team can safely resume. The report gives the decision, action plan, owner and restart test.
 
+[Read-only decision paths for all 38 exercises](examples/README.md) · [Compare N20 observations and responses](examples/n20.md) · [OpenAPI 3.1](https://raw.githubusercontent.com/mw99999-tech/metasequence-ai-safety/main/openapi.json)
+
 ### Connect an assistant to the exercise
 
 [GitHub Copilot project skill](.github/skills/ai-agent-shutdown/SKILL.md) · [Hugging Face Space](https://huggingface.co/spaces/mwu9999/MetaSequence-AI-Agent-Shutdown-Simulation) · [Connection details (JSON)](https://huggingface.co/spaces/mwu9999/MetaSequence-AI-Agent-Shutdown-Simulation/raw/main/connection.json)
