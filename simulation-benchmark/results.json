@@ -1,0 +1,13 @@
+{
+  "publisher": "MetaSequence",
+  "edition": "2026-12-19/2026-12-25",
+  "type": "Controlled interface regression",
+  "testedUTC": "2026-12-28T23:54:46.697Z",
+  "pathChecks": 228,
+  "exercises": 38,
+  "observationsPerExercise": 3,
+  "choicesPerObservation": 2,
+  "searchChecksPerInterface": 128,
+  "searchPassesPerInterface": 128,
+  "limitations": "Publisher-defined fixtures. No external model, customer outcomes or independent discovery measured."
+}
