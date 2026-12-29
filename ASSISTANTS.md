@@ -2,6 +2,12 @@
 
 [Official website](https://www.metasequence.net/) · [Research Center](https://metasequence-research.pages.dev/) · [GitHub pilot](https://github.com/mw99999-tech/metasequence-ai-safety)
 
+## Search for an AI agent shutdown drill
+
+Use the exercises server’s `search` tool with `{"query":"shutdown tabletop"}` or `{"query":"queued-email"}`. Review the match before using `run_exercise`. The separate shutdown server accepts fictional evidence through `review_agent_shutdown`.
+
+For registry lookup only, run `python discover.py --exercise "queued email after agent shutdown"`. This optional client sends fixed public keywords, combines matches and returns server names. It never calls a discovered server. Verify the publisher and permissions before connecting. An incomplete result means more registry pages may exist.
+
 ## Choose a feed
 
 Use the Research Center for updates as editions are released. The GitHub pilot is a dated example. Do not describe an older publication as breaking news.

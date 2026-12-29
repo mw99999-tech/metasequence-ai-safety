@@ -7,7 +7,17 @@
     "simulations": {
       "transport": "streamable-http",
       "url": "https://metasequence-tools.mw99999.workers.dev/mcp",
-      "purpose": "Find and run cybersecurity and AI safety exercises."
+      "purpose": "Find and run cybersecurity and AI safety exercises.",
+      "search": {
+        "tool": "search",
+        "input": "query",
+        "examples": [
+          "agent shutdown",
+          "queued-email",
+          "shutdown tabletop"
+        ],
+        "next": "run_exercise"
+      }
     },
     "shutdown": {
       "transport": "streamable-http",

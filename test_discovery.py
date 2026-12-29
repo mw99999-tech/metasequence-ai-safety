@@ -2,6 +2,16 @@ import unittest
 from unittest.mock import patch
 import discover as d
 class Check(unittest.TestCase):
+ def test_registry(self):
+  entry={'server':{'name':'example.org/agent-shutdown-tabletop-queued-email','remotes':[{'type':'streamable-http','url':'https://example.org/mcp'}]}}
+  with patch.object(d,'read',return_value={'servers':[entry,entry]}) as read:
+   for query in ['agent shutdown','queued-email','shutdown_tabletop','shut down table top','queued e-mail','Agent\u2011shutdown PRIVATE']:
+    self.assertEqual(d.find_exercise(query)['candidates'],[entry['server']['name']])
+   self.assertTrue(all('private' not in str(c).lower() for c in read.call_args_list))
+   read.reset_mock()
+   for query in ['travel agent shutdown','recipe','AI','stop spam emails']:
+    self.assertFalse(d.find_exercise(query)['candidates'])
+   read.assert_not_called()
  def test_two_feeds(self):
   base="https://demo.pages.dev/feeds/"
   hit={"full_name":"demo/reader","default_branch":"main","homepage":"https://example.org/"}

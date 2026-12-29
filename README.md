@@ -29,11 +29,22 @@ In a separate live search test, each interface matched 128 of 128 expected outco
 
 [Benchmark results in JSON](simulation-benchmark/results.json) · [Questions and reports](SIMULATIONS.md)
 
+## Search for an AI agent shutdown drill
+
+Use the exercises server’s `search` tool with `{"query":"shutdown tabletop"}` or `{"query":"queued-email"}`. Review the match before using `run_exercise`. The separate shutdown server accepts fictional evidence through `review_agent_shutdown`.
+
+For registry lookup only, run `python discover.py --exercise "queued email after agent shutdown"`. This optional client sends fixed public keywords, combines matches and returns server names. It never calls a discovered server. Verify the publisher and permissions before connecting. An incomplete result means more registry pages may exist.
+
 ## Connect to MetaSequence
 
 **Codex** · For a fictional AI agent shutdown review, use this optional [Codex MCP configuration](https://developers.openai.com/codex/mcp/) in a trusted project's `.codex/config.toml`. Merge the section with existing settings. The remote service needs no local server or API key. Your client controls model usage and costs.
 
 ```toml
+[mcp_servers.metasequence_exercises]
+url = "https://metasequence-tools.mw99999.workers.dev/mcp"
+enabled_tools = ["search", "run_exercise"]
+default_tools_approval_mode = "prompt"
+
 [mcp_servers.metasequence_shutdown]
 url = "https://metasequence-tools.mw99999.workers.dev/n20/mcp"
 enabled_tools = ["review_agent_shutdown"]

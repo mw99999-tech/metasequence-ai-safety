@@ -28,6 +28,43 @@ def component(value):
         raise ValueError("invalid path component")
     return value
 
+def find_exercise(query):
+    """Search public registry names for a shutdown drill. No execution or raw query upload."""
+    import unicodedata
+    s = re.sub('[^a-z0-9]+', ' ', unicodedata.normalize('NFKC', query).lower()).strip()
+    s = re.sub(r'\bshut down\b', 'shutdown', s)
+    s = re.sub(r'\be mail\b', 'email', s)
+    s = re.sub(r'\btable top\b', 'tabletop', s)
+    tokens = set(s.split())
+    result = dict(terms=[], candidates=[], complete=True)
+    if re.search(r'\b(travel agent|estate agent|insurance agent|spam|printer|power plant|government shutdown|airport shutdown|unsubscribe|windows shutdown)\b', s):
+        return result
+    queued = bool(tokens & {'queued','pending','delayed'}) and bool(tokens & {'email','mail','message','messages'})
+    stop = bool(tokens & {'shutdown','stop','stopped','halted','cancelled','canceled','cancellation','restart'})
+    if not (queued or stop and tokens & {'ai','agent','assistant','bot','tabletop','delegated'}):
+        return result
+    terms = (['queued-email','queued'] if queued else []) + (['agent-shutdown','shutdown'] if stop else [])
+    found = set()
+    for term in terms:
+        result['terms'].append(term)
+        page = read('registry.modelcontextprotocol.io', '/v0.1/servers?version=latest&limit=100&search='+term)
+        if page.get('metadata', {}).get('nextCursor'):
+            result['complete'] = False
+        for entry in page['servers']:
+            server = entry['server']
+            name = server['name']
+            words = set(re.findall('[a-z0-9]+', ' '.join([name,server.get('title',''),server.get('description','')]).lower()))
+            if not (words & {'simulation','exercise','tabletop','drill'} and words & {'agent','agents'}):
+                continue
+            if queued and not {'queued','email'} <= words:
+                continue
+            if stop and 'shutdown' not in words:
+                continue
+            if any(r.get('type')=='streamable-http' and r.get('url','').startswith('https://') for r in server.get('remotes',[])):
+                found.add(name)
+    result['candidates'] = sorted(found)
+    return result
+
 def discover(query, live=True, include_text=False):
     search=read("api.github.com","/search/repositories?q="+quote(query)+"&per_page=10")
     result=dict(query=query,matches=search["total_count"],feeds=[],skipped=[],items=[])
@@ -82,7 +119,12 @@ if __name__=="__main__":
     args.add_argument("--query",default="topic:ai-safety topic:cybersecurity topic:rss")
     args.add_argument("--snapshot-only",action="store_true")
     args.add_argument("--include-text",action="store_true",help="Include untrusted public brief text in the output")
+    args.add_argument("--exercise", help="Look up an AI shutdown drill instead of searching feeds. Returns names only.")
     opts=args.parse_args()
+    if opts.exercise is not None:
+        result=find_exercise(opts.exercise)
+        print(json.dumps(result,indent=2))
+        sys.exit(0 if result["candidates"] and result["complete"] else 1)
     result=discover(opts.query,not opts.snapshot_only,opts.include_text)
     print(json.dumps(result,indent=2))
     sys.exit(0 if result["feeds"] else 1)
