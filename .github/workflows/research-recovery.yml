@@ -1,0 +1,90 @@
+name: Research recovery copy
+on:
+  schedule:
+    - cron: '43 20 * * 2'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/research-recovery.yml']
+permissions:
+  contents: write
+concurrency: research-recovery
+jobs:
+  snapshot:
+    if: github.repository == 'mw99999-tech/metasequence-ai-safety' && github.ref == 'refs/heads/main' && !github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Validate and encrypt the public research edition
+        run: |
+          node <<'SCRIPT'
+          const fs=require('node:fs'), crypto=require('node:crypto'), z=require('node:zlib'), assert=require('node:assert/strict')
+          const root='https://metasequence-research.pages.dev'
+          const paths=["/briefing.js", "/citation.js", "/design.css", "/", "/llms.txt", "/metasequence-logo.png", "/profiles.js", "/robots.txt", "/services.json", "/sitemap-v2.xml", "/sitemap.txt", "/sitemap.xml", "/about/", "/assistants/", "/challenge/", "/editorial/", "/feeds/ai.json", "/feeds/ai.xml", "/feeds/all.json", "/feeds/all.xml", "/feeds/catalog.json", "/feeds/challenge.json", "/feeds/challenge.xml", "/feeds/changes.json", "/feeds/edge.json", "/feeds/edge.xml", "/feeds/governance.json", "/feeds/governance.xml", "/feeds/identity.json", "/feeds/identity.xml", "/feeds/incident.json", "/feeds/incident.xml", "/feeds/", "/feeds/mail.json", "/feeds/mail.xml", "/feeds/ot.json", "/feeds/ot.xml", "/feeds/supply.json", "/feeds/supply.xml", "/integration/", "/n01/brief.json", "/n01/exercise.json", "/n01/", "/n02/brief.json", "/n02/exercise.json", "/n02/", "/n03/brief.json", "/n03/exercise.json", "/n03/", "/n04/brief.json", "/n04/exercise.json", "/n04/", "/n05/brief.json", "/n05/exercise.json", "/n05/", "/n06/brief.json", "/n06/exercise.json", "/n06/", "/n07/brief.json", "/n07/exercise.json", "/n07/", "/n08/brief.json", "/n08/exercise.json", "/n08/", "/n09/brief.json", "/n09/exercise.json", "/n09/", "/n10/brief.json", "/n10/exercise.json", "/n10/", "/n11/brief.json", "/n11/exercise.json", "/n11/", "/n12/brief.json", "/n12/exercise.json", "/n12/", "/n13/brief.json", "/n13/exercise.json", "/n13/", "/n14/brief.json", "/n14/exercise.json", "/n14/", "/n15/brief.json", "/n15/exercise.json", "/n15/", "/n16/brief.json", "/n16/exercise.json", "/n16/", "/n17/brief.json", "/n17/exercise.json", "/n17/", "/n18/brief.json", "/n18/exercise.json", "/n18/", "/n19/brief.json", "/n19/exercise.json", "/n19/", "/n20/brief.json", "/n20/exercise.json", "/n20/", "/n21/brief.json", "/n21/exercise.json", "/n21/", "/n22/brief.json", "/n22/exercise.json", "/n22/", "/n23/brief.json", "/n23/exercise.json", "/n23/", "/n24/brief.json", "/n24/exercise.json", "/n24/", "/n25/brief.json", "/n25/exercise.json", "/n25/", "/n26/brief.json", "/n26/exercise.json", "/n26/", "/n27/brief.json", "/n27/exercise.json", "/n27/", "/n28/brief.json", "/n28/exercise.json", "/n28/", "/n29/brief.json", "/n29/exercise.json", "/n29/", "/n30/brief.json", "/n30/exercise.json", "/n30/", "/n31/brief.json", "/n31/exercise.json", "/n31/", "/n32/brief.json", "/n32/exercise.json", "/n32/", "/n33/brief.json", "/n33/exercise.json", "/n33/", "/n34/brief.json", "/n34/exercise.json", "/n34/", "/n35/brief.json", "/n35/exercise.json", "/n35/", "/n36/brief.json", "/n36/exercise.json", "/n36/", "/n37/brief.json", "/n37/exercise.json", "/n37/", "/n38/brief.json", "/n38/exercise.json", "/n38/", "/research-notes/", "/feeds/sectors/cloud.json", "/feeds/sectors/cloud.xml", "/feeds/sectors/development.json", "/feeds/sectors/development.xml", "/feeds/sectors/finance.json", "/feeds/sectors/finance.xml", "/feeds/sectors/healthcare.json", "/feeds/sectors/healthcare.xml", "/feeds/sectors/integration.json", "/feeds/sectors/integration.xml", "/feeds/sectors/managed.json", "/feeds/sectors/managed.xml", "/feeds/sectors/manufacturing.json", "/feeds/sectors/manufacturing.xml", "/feeds/sectors/professional.json", "/feeds/sectors/professional.xml", "/feeds/sectors/reseller.json", "/feeds/sectors/reseller.xml", "/feeds/sectors/retail.json", "/feeds/sectors/retail.xml", "/feeds/sectors/saas.json", "/feeds/sectors/saas.xml", "/topics/ai/", "/topics/edge/", "/topics/governance/", "/topics/identity/", "/topics/incident/", "/topics/mail/", "/topics/ot/", "/topics/supply/"]
+          const key='MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAusPvw1dfcZP6HNG1Bn0Eqhtwqyy4r9Z6B57xy+iGEjCvlJd65pEC2wzCtawUDXOLT+S0RrvOnqv25hHiCcraz4v1KN4m/c3FJytSx3WFkHKwgysz8Q/L1K0Jkxrc7T425/diDifc4ePUvCTKziaFBfISxQa3IJSaZDLIwhMdlcZh2arn91caWB0ZLwles0NGPFwbGRLABvCgaDyIAXb6G0vUCLdcZGNZv9I9K0pWSBzTm2+3LmwV3WWHil2KpPlpphHOKvhbv0ILWqbRvxUOaepSICjoMotub2R2sksKqtyFurVIV88pmtZFIXMN+ilooBn7vecQJewy28Ks3yky8UL0BclhmbWzHha5KkrkcNz5I3e48SwxmHImL1OVrINrVHgl8ubOObtAneOcIdBF8+Vi8+RMdpfSEicM+BFIwMqsVSc1KJ4olowuIvIfF1DNQjDfs3w25RiWNpjNfUJ3lPgRAeSXXDreRNkLOj6MAn+ho1z8LDi8h3ZHVxSy8faRAgMBAAE='
+          const sha=b=>crypto.createHash('sha256').update(b).digest('hex')
+          async function get(p){
+           for(let i=0;i<3;i++){
+           try{
+           const r=await fetch(root+p,{redirect:'error',signal:AbortSignal.timeout(15000),headers:{'User-Agent':'MetaSequence-Backup/1.0','X-MetaSequence-Test':'1'}})
+           assert(r.ok&&!r.headers.has('x-metasequence-recovery'))
+           const data=[];let n=0
+           for await(const c of r.body){n+=c.length;assert(n<=2000000);data.push(c)}
+           const b=Buffer.concat(data)
+           assert(n>0)
+           if(p.endsWith('/'))assert.equal(b.toString().split('Published by META SEQUENCE, LLC. Third-party materials remain with their respective rights holders.').length,2)
+           if(p.endsWith('.json'))JSON.parse(b)
+           if(p.endsWith('.xml'))assert(/<(rss|feed|urlset)\b/.test(b.toString()))
+           return b
+           }catch(e){if(i==2)throw Error('Hold release '+p);await new Promise(r=>setTimeout(r,1000))}
+           }
+          }
+          async function run(){
+           const feed=await get('/feeds/all.json'),items=JSON.parse(feed).items
+           assert(items.length>=38&&items.length<=80)
+           for(const a of items){
+           assert(a.url.startsWith(root+'/')&&/^\/n[0-9]{2,4}\/$/.test(a.url.slice(root.length)))
+           const p=a.url.slice(root.length)
+           for(const end of ['','brief.json','exercise.json'])if(!paths.includes(p+end))paths.push(p+end)
+           }
+           const rows={},todo=paths.slice()
+           async function task(){while(todo.length){
+           const p=todo.shift(),b=await get(p)
+           rows[p]={sha:sha(b),data:b.toString('base64')}
+           }}
+           await Promise.all(Array.from({length:4},task))
+           assert.equal(sha(feed),rows['/feeds/all.json'].sha)
+           assert.equal(sha(await get('/feeds/all.json')),sha(feed))
+           for(const a of items){
+           const p=a.url.slice(root.length),brief=JSON.parse(Buffer.from(rows[p+'brief.json'].data,'base64'))
+           assert.equal(brief._metasequence.revision,a._metasequence.revision)
+           }
+           const packed=z.gzipSync(JSON.stringify({at:new Date(),rows}))
+           const k=crypto.randomBytes(32),iv=crypto.randomBytes(12),cipher=crypto.createCipheriv('aes-256-gcm',k,iv)
+           const wrapped=crypto.publicEncrypt({key:Buffer.from(key,'base64'),format:'der',type:'spki',oaepHash:'sha256'},k)
+           const out=Buffer.concat([wrapped,iv,cipher.update(packed),cipher.final(),cipher.getAuthTag()])
+           assert(out.length<5000000)
+           fs.writeFileSync('research.enc',out)
+           console.log(paths.length,'encrypted and checked',sha(out))
+          }
+          run().catch(e=>{console.error(e.message);process.exitCode=1})
+          SCRIPT
+      - name: Save the encrypted edition on the recovery branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          repo="repos/$GITHUB_REPOSITORY"
+          test "$(gh api "$repo" --jq .visibility)" = public
+          blob=$(base64 -w0 research.enc | gh api "$repo/git/blobs" -f encoding=base64 -F content=@- --jq .sha)
+          tree=$(printf '{"tree":[{"path":"research.enc","mode":"100644","type":"blob","sha":"%s"}]}' "$blob" | gh api "$repo/git/trees" --input - --jq .sha)
+          ref="heads/research-recovery"
+          if parent=$(gh api "$repo/git/ref/$ref" --jq .object.sha 2>/dev/null); then
+            commit=$(gh api "$repo/git/commits" -f tree="$tree" -f 'parents[]'="$parent" -f message="Encrypted research snapshot $GITHUB_RUN_ID" --jq .sha)
+            gh api -X PATCH "$repo/git/refs/$ref" -f sha="$commit" --silent
+          else
+            commit=$(gh api "$repo/git/commits" -f tree="$tree" -f message="Initial encrypted research snapshot" --jq .sha)
+            gh api "$repo/git/refs" -f ref="refs/$ref" -f sha="$commit" --silent
+          fi
+          test "$(gh api "$repo/contents/research.enc?ref=$commit" --jq .sha)" = "$blob"
+          echo "Recovery commit $commit"
