@@ -27,7 +27,7 @@ jobs:
           async function get(p){
            for(let i=0;i<3;i++){
            try{
-           const r=await fetch('https://'+p.replace(/index\.html$/,''),{redirect:'error',signal:AbortSignal.timeout(15000),headers:{'User-Agent':'MetaSequence-Backup/1.0','X-MetaSequence-Test':'1'}})
+           const r=await fetch('https://'+(p.startsWith('huggingface.co/')?p:p.replace(/index\.html$/,'')),{redirect:'error',signal:AbortSignal.timeout(15000),headers:{'User-Agent':'MetaSequence-Backup/1.0','X-MetaSequence-Test':'1'}})
            assert(r.ok&&!r.headers.has('x-metasequence-recovery'))
            const data=[];let n=0
            for await(const c of r.body){n+=c.length;assert(n<=2000000);data.push(c)}
